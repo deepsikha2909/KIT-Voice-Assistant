@@ -1,0 +1,9 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://kit-voice-assistant-4mcx.onrender.com/$1"
+    }
+  ]
+}
