@@ -1,0 +1,39 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*secret*
+*credentials*
+*access_token*
+*api_key*
+*participant_key*
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node / Vite
+node_modules/
+frontend/node_modules/
+dist/
+build/
+frontend/dist/
+frontend/dist-ssr/
+.vite/
+coverage/
+
+# Generated files and local tooling
+*.log
+.pytest_cache/
+.coverage
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
